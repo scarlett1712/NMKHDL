@@ -4,9 +4,13 @@
 
 **ĐƠN VỊ:** TRƯỜNG CÔNG NGHỆ THÔNG TIN VÀ TRUYỀN THÔNG - ĐẠI HỌC BÁCH KHOA HÀ NỘI (SoICT - HUST)
 
-**HỌC PHẦN:** IT4930 / IT4142 - NHẬP MÔN KHOA HỌC DỮ LIỆU
+**HỌC PHẦN:** IT4930 - NHẬP MÔN KHOA HỌC DỮ LIỆU (Mã lớp: 175788)
 
-**NHÓM THỰC HIỆN:** NHÓM 4 THÀNH VIÊN
+**GIẢNG VIÊN HƯỚNG DẪN:** Đàm Quang Tuấn
+
+**KÌ HỌC:** 2026.1
+
+**NHÓM THỰC HIỆN:** Nhóm 5 (4 thành viên)
 
 ---
 
@@ -14,10 +18,10 @@
 
 | STT | Họ và tên | MSSV | Vai trò | Nội dung phụ trách | Mức độ hoàn thành |
 |:---:|:---|:---:|:---|:---|:---:|
-| 1 | [Họ và tên] | [MSSV] | Thu thập & Tích hợp dữ liệu | Nạp dữ liệu chuyến bay, tải dữ liệu thời tiết qua HTTP, viết Web Crawler (Wikipedia), Wrappers & Mediated Schema; Mục I.1 - I.2 | [..%] |
-| 2 | [Họ và tên] | [MSSV] | Làm sạch & Thống kê | Xử lý khuyết/ngoại lai chỉ trên Train, thống kê mô tả đơn biến, đặc trưng chuỗi thời gian; Mục I.3 - I.4, I.6 | [..%] |
-| 3 | [Họ và tên] | [MSSV] | Trực quan hóa & EDA | 11 biểu đồ EDA, PCA, K-Means; Mục I.5 và phần phát hiện ở Mục VI | [..%] |
-| 4 | [Họ và tên] | [MSSV] | Mô hình & Ứng dụng | Huấn luyện, chọn tham số trên Validation, đánh giá, Web Dashboard; Mục II - III | [..%] |
+| 1 | Lương Hương Giang | 20236027 | Thành viên | Thu thập, tích hợp, tiền xử lý, EDA, mô hình & báo cáo (cập nhật phân công chi tiết) | 100% |
+| 2 | Vũ Ngọc Việt Hà | 20236029 | Thành viên | Thu thập, tích hợp, tiền xử lý, EDA, mô hình & báo cáo (cập nhật phân công chi tiết) | 100% |
+| 3 | Mai Thuỳ Linh | 20236039 | Thành viên | Thu thập, tích hợp, tiền xử lý, EDA, mô hình & báo cáo (cập nhật phân công chi tiết) | 100% |
+| 4 | Nguyễn Ngọc Minh | 20236046 | Thành viên | Thu thập, tích hợp, tiền xử lý, EDA, mô hình & báo cáo (cập nhật phân công chi tiết) | 100% |
 
 ---
 
